@@ -1,0 +1,10 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+httpx==0.28.1
+pydantic==2.10.4
+pydantic-settings==2.7.0
+numpy==2.2.1
+# RAG (опционально — при отсутствии используется лёгкий TF-IDF fallback)
+faiss-cpu==1.9.0.post1
+sentence-transformers==3.3.1
